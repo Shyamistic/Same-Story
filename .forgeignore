@@ -1,0 +1,9 @@
+launch/
+submission/
+public-release/
+public-exports/
+demo/
+research/
+test/
+.env
+.env.*

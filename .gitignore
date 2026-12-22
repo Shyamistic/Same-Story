@@ -1,0 +1,16 @@
+node_modules/
+web/dist/
+.env
+.env.*
+manifest.local.yml
+launch/captures/
+launch/audio/
+launch/render/
+launch/models/
+launch/*.mp4
+launch/live/raw/
+launch/live/audio/
+launch/live/render/
+submission/
+public-release/
+public-exports/

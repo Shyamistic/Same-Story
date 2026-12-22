@@ -1,0 +1,33 @@
+{
+  "name": "same-story-for-jira",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite web",
+    "build:demo": "node scripts/build-demo.js",
+    "build": "vite build web --base=./",
+    "release:production": "npm run build && .\\node_modules\\node\\bin\\node.exe node_modules/@forge/cli/out/bin/cli.js deploy -e production --non-interactive",
+    "forge:login": ".\\node_modules\\node\\bin\\node.exe node_modules/@forge/cli/out/bin/cli.js login",
+    "verify:queue": "node scripts/verify-queue.mjs",
+    "test": "node --test test/*.test.js",
+    "run:fixture": "node scripts/run-fixture.js",
+    "demo:checkout": "node examples/checkout/run.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@forge/api": "latest",
+    "@forge/events": "latest",
+    "@forge/kvs": "latest",
+    "@forge/llm": "latest",
+    "@forge/resolver": "latest"
+  },
+  "devDependencies": {
+    "@forge/bridge": "latest",
+    "@forge/cli": "^16.1.0",
+    "node": "22.23.4",
+    "vite": "^7.0.0"
+  }
+}
