@@ -1,61 +1,84 @@
 # Same Story? for Jira
 
-**One Jira filter kept 1 of 50 work items. Adding an empty-label check kept 49. Both queries ran successfully.**
+<img align="right" src="assets/Same-Story-Thumbnail.png" width="30%" alt="One ticket takes two paths through Jira" />
 
-Same Story? helps operations leads find which work a policy would drop, decide what should happen and verify that decision in Jira. Support and Finance can ask Rovo what the team approved.
+**“Hide automated tests.” Would you expect 48 unlabeled tickets to disappear too?**
+
+In our Jira demo, one filter returned **1 of 50** issues. Adding `OR labels IS EMPTY` returned **49 of 50**. Both queries ran successfully.
+
+Same Story? helps operations leads spot missing work, agree on the disputed case and turn that decision into a test.
 
 [Install in Jira][jira-install] · [Judge walkthrough](docs/Judge-instructions.md) · [Privacy policy](https://same-story-jira-privacy.seasonaljam256.chatgpt.site/)
 
 ## Inspiration
 
-“Exclude automated tests” sounded clear until we asked about an unlabeled issue. The approved policy kept it in the queue. A proposed change excluded it. A queue owner could miss work without seeing an error. Jira users have reported the same behavior in their own filters. [Atlassian Community example](https://community.atlassian.com/forums/discussion/1220794/jql-excluding-label-while-keeping-empty-label-issues-in-filter-query)
+Imagine starting a support shift with one ticket in your queue. How would you know to look for the other 48? [A Jira user asked how to keep that work visible](https://community.atlassian.com/forums/discussion/1220794/jql-excluding-label-while-keeping-empty-label-issues-in-filter-query).
+
+<br clear="right" />
 
 ## What it does
 
-[![Jira recording showing a live comparison returning 1 and 49 from the same sample of 50](assets/gifs/jira-queue.gif)](assets/gifs/jira-queue.gif)
+[![Jira reveals 48 tickets missing from one filter](assets/gifs/jira-queue.gif)](assets/gifs/jira-queue.gif)
 
-**Find the missing issue.** Jira compares both clauses on the same work items. Open a dropped issue, then flip your preference and see which clause fits. The counts stay fixed.
+**Inspect the difference.** In **Same Story decisions**, compare both filters on your project. Open a missing ticket. Reverse your preference and watch the recommendation change while the counts stay fixed.
 
-**Settle the case before rollout.** The owner and a second reader commit to answers before reveal. Jira flags conflicting proposals, records the approved examples and lets another Jira account review them. The team can run a live JQL test or pass the approved fixture to development.
+**Resolve a conflict.** Our draft dropped unlabeled tickets. The approved policy kept them. Jira shows the disagreement side by side. A teammate can review the decision and the owner can test it on real issues.
 
-**Answer from the approved record.** In our Finance pilot, Same Story Guide found that an accepted invitation counts before first sign-in. For revoked access, it flagged an uncovered case and reported that implementation was unverified.
+**Ask Rovo.** In our Finance pilot, Same Story Guide confirmed a seat became billable on acceptance, before first sign-in. It flagged revoked access as uncovered and implementation as unverified.
 
-[![Rovo recording checking an approved Finance example and flagging an uncovered case](assets/gifs/rovo-guide.gif)](assets/gifs/rovo-guide.gif)
+[![Rovo checks a billing decision and flags missing evidence](assets/gifs/rovo-guide.gif)](assets/gifs/rovo-guide.gif)
 
-**Try it as a judge.** Open **Same Story decisions** from a Jira project’s **More** menu if the tab is hidden. For a fixed result on any site with a readable issue, open **Same Story?** and start private checkout practice at $75. Both paths run without model calls.
+**Try it solo.** On a Jira issue, open **View app actions → Same Story?** Set private practice to $75. Should a $78 cart with a $10 coupon ship free? Lock your answer, reveal, approve and run both checkouts. Reverse your answer in a new round and the other one passes. No model calls required.
 
 ## How we built it
 
-[![Atlassian Forge architecture from Jira policy through approval, testing and handoff](assets/gallery/06-Architecture.png)](assets/gallery/06-Architecture.png)
+Forge runs the comparison with your Jira permissions. For supported free-text rules, a Forge model drafts decision tables. Our engine validates them and finds the fewest examples that distinguish every pair of readings we can tell apart within the candidate set.
 
-Forge Custom UI uses Jira permissions to run the label check. For supported free-text stories, a Forge model drafts decision tables. Deterministic code validates the tables and selects the smallest set of cases that distinguishes the supported readings in a bounded candidate pool. Forge storage binds the approval to the story revision. Rovo reads current evidence, and Atlassian MCP can collect a coding agent’s blind prediction and supply the approved fixture.
+Through Atlassian MCP, a coding agent can answer the same cases blind, then retrieve the approved tests. Forge storage ties approval to the Jira revision. Edit the rule and Rovo and MCP stop using the old answer.
 
-Jira Planner helps teams write requirements. Same Story? starts with an existing rule and checks what two readings would do to the same case. [Jira Planner overview](https://www.atlassian.com/blog/jira/introducing-jira-planner)
+[![Forge architecture from Jira decision to test, Rovo and MCP](assets/gallery/06-Architecture.png)](assets/gallery/06-Architecture.png)
 
 ## Challenges we ran into
 
-A tie can hide an unlabeled issue just outside the sample. The preview lists missing label groups and withholds an empty-label recommendation when it has no example. It checks up to 50 recent visible items. Editing the story also makes the earlier approval stale, so Rovo and MCP look for a current one.
+What if the first unlabeled ticket is number 51? We check up to 50 recently updated visible issues, list missing groups and withhold the recommendation when none are unlabeled.
 
 ## Accomplishments that we're proud of
 
-- **Live Jira test.** The original clause passed **2/3** approved cases. The empty-label check passed **3/3**. These are test scores, separate from the 1 and 49 items returned by the preview.
-- **Separate Jira installation.** An external agent reproduced both workflows on another site. The checkout passed **2/4 before discounts** and **4/4 after discounts** on four approved synthetic orders.
+- **Live Jira test.** On three control issues the original filter passed **2/3** expectations. The empty-label check passed **3/3**.
+- **Second installation.** An external agent reproduced both workflows. On four synthetic carts, checking before discounts passed **2/4**. Checking after discounts passed **4/4**.
 
 ## What we learned
 
-“Does this policy look clear?” got us agreement. “Does this unlabeled issue belong in the queue?” exposed the decision the team still needed to make.
+Two people can agree on “hide automated tests” and still build different queues. One unlabeled ticket makes the disagreement visible.
 
 ## What's next for Same Story?
 
-Pilot with support and operations teams on their own policies. Measure how quickly they find the first missed item, how often they resolve an uncovered case and whether an approved example catches a later implementation mistake.
-
-**Codegeist 2026 · Apps for Business Teams · Best Agents (Rovo)**
+Pilot with support leads. Measure time to the first missed ticket and track how often a saved example catches a regression.
 
 <!-- Developer setup below. The Devpost version ends here. -->
+
+## Reproduce the results
+
+Both checks run on Jira Cloud without a second account, an external client or a Forge model call. [Step-by-step setup and Rovo prompts](docs/Judge-instructions.md)
+
+**Queue preview.** Choose `automated` and **Keep in the queue**. On a project containing only these three issues, Jira returns **one** issue with the first clause and **two** with the second. A correct exclusion also counts as a pass in the separate saved test.
+
+| Labels | Team expects | `labels NOT IN ("automated")` | With `OR labels IS EMPTY` |
+|---|---|---|---|
+| None | Keep | Drop | Keep |
+| `automated` | Drop | Drop | Drop |
+| `manual` | Keep | Keep | Keep |
+| **Test score** | | **2/3** | **3/3** |
+
+**Private checkout.** Use a $75 threshold and a $10 coupon. After reveal, choose **Add boundary examples**. Approve **Charge shipping** at $78 and $84, then **Free shipping** at $85 and $86. Run both checkouts. Only the last two orders still qualify after the discount. These four examples are separate from the ten-order preview.
+
+**What was tested.** The queue and Rovo recordings use our demo project. Before the final UI changes, a separate agent-operated installation reproduced the queue and checkout paths on different data. The MCP segment illustrates a scripted handler test. The [live client steps](docs/Judge-instructions.md#optional-external-coding-agent) require admin enablement and OAuth.
 
 ## Develop and test
 
 Use Node.js 22. Run `npm ci`, `npm test` and `npm run build`. The app entry points are in [manifest.yml](manifest.yml), Jira and Forge integration in [src](src), and Custom UI in [web](web).
+
+Run `npm run verify:queue` to exercise 63 synthetic samples, both choices for each sample and 576 inconsistent responses. These local checks complement the live Jira test.
 
 To deploy your own copy, register a separate app in a Forge developer space you control, then deploy and install it on your Jira test site using the Forge CLI. The shipped manifest identifies the competition app. The judge walkthrough uses the hosted release. [Forge setup](https://developer.atlassian.com/platform/forge/getting-started/)
 

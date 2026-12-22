@@ -1,6 +1,13 @@
 # Test Same Story? in Jira Cloud
 
-**Start with the live queue** if your project has unlabeled work. For a predictable result on any site with one readable work item, try the private checkout. Both exercises run inside Jira without model calls or changes to issues and filters. Rovo is optional and needs a saved decision outside practice.
+**Testing alone?** Install once, then pick the path that matches your site. The private checkout and queue preview run inside Jira without model calls or edits to work items and filters.
+
+| What you have | Where to start | What to look for |
+|---|---|---|
+| One readable issue | [Private checkout](#one-person-one-minute-one-test) | Change your answer and the passing checkout switches. |
+| A project with unlabeled work | [Live queue](#live-project-check-no-saved-changes) | Open a ticket the first filter missed. If all sampled tickets have labels, try checkout instead. |
+| Two disposable issues | [Policy conflict](#reproduce-the-policy-conflict-on-your-own-site) | Compare the draft with an approval. A second account is optional. |
+| Rovo and one saved approval | [Same Story Guide](#rovo-bonus-path) | Ask which case was approved and whether a test exists. Private samples stay out of Rovo. |
 
 ## Install
 
@@ -15,7 +22,7 @@ If the project opens but the panel stays blank after a refresh, ask your network
 1. Open **Try a sample policy in Jira · No AI credits** in the issue panel. Enter **75** for the USD threshold. Choose **Start private sample**.
 2. For the $78 cart with a $10 coupon choose **Charge shipping** and **Lock answers and reveal**. The example checkout grants free shipping because it checks the original subtotal.
 3. Leave **Outcome to approve** on **Charge shipping**. Choose **Compare 10 sample orders**. Four synthetic orders change outcome. Enter “Apply the coupon first.” in **Decision note** and select **Approve examples**.
-4. Choose **Run both checkout implementations**. Before discounts fails 0/1 and after discounts passes 1/1. Expand **View or copy fixture JSON** to inspect the test input.
+4. Choose **Run both checkout implementations**. Expect **0/1 passed** before discounts and **1/1 passed** after discounts. The $10 coupon brings the cart down to $68, below the $75 threshold. Expand **View or copy fixture JSON** to inspect the test input.
 5. Choose **Back to Jira story**. To challenge the result, start a new sample and approve **Free shipping** for that cart instead. The passing implementation changes.
 
 **Optional stronger check.** Start another $75 sample. After reveal and before approving, use **Add boundary examples** or add each via **Try another scenario → Add current inputs to review**. Keep the $10 coupon. Charge shipping on $78 and $84 carts. Give free shipping on $85 and $86 carts. Approve all four and run both implementations. Expect **2/4 before discounts** and **4/4 after discounts**. The ten preview orders are a separate illustration.
