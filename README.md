@@ -8,11 +8,13 @@ In our Jira demo, one filter returned **1 of 50** issues. Adding `OR labels IS E
 
 Same Story? helps operations leads spot missing work, agree on the disputed case and turn that decision into a test.
 
-[Install in Jira][jira-install] · [Judge walkthrough](docs/Judge-instructions.md) · [Privacy policy](https://same-story-jira-privacy.seasonaljam256.chatgpt.site/)
+[Watch the demo](https://youtu.be/MiE_pyycwbE) · [Install in Jira][jira-install] · [Judge walkthrough](docs/Judge-instructions.md) · [Privacy policy](https://same-story-jira-privacy.seasonaljam256.chatgpt.site/)
 
 ## Inspiration
 
 Imagine starting a support shift with one ticket in your queue. How would you know to look for the other 48? [A Jira user asked how to keep that work visible](https://community.atlassian.com/forums/discussion/1220794/jql-excluding-label-while-keeping-empty-label-issues-in-filter-query).
+
+**Would it happen outside our demo?** We tested 150 unresolved bugs across three public Atlassian projects. Our example triage queue should include every bug except those tagged `accessibility`. The original filter showed **52 of 149 eligible bugs**. Including empty labels showed **all 149**. [Inspect the 97 additional matches and rerun the queries](docs/Queue-evidence.md).
 
 <br clear="right" />
 
@@ -59,7 +61,11 @@ Pilot with support leads. Measure time to the first missed ticket and track how 
 
 ## Reproduce the results
 
-Both checks run on Jira Cloud without a second account, an external client or a Forge model call. [Step-by-step setup and Rovo prompts](docs/Judge-instructions.md)
+[![Public Jira test showing 28, 33 and 36 additional matches](assets/gallery/07-Queue-impact.png)](docs/Queue-evidence.md)
+
+The [public tracker study](docs/Queue-evidence.md) measured filter visibility under an example policy. No live queues were changed. Run `node scripts/check-impact.mjs` to verify the recorded results, or add `--live` for a fresh sample. Results vary with the underlying tickets.
+
+Try the following two checks on Jira Cloud without a second account, an external client or a Forge model call. [Step-by-step setup and Rovo prompts](docs/Judge-instructions.md)
 
 **Queue preview.** Choose `automated` and **Keep in the queue**. On a project containing only these three issues, Jira returns **one** issue with the first clause and **two** with the second. A correct exclusion also counts as a pass in the separate saved test.
 

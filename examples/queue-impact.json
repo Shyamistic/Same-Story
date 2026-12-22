@@ -1,0 +1,929 @@
+{
+  "label": "accessibility",
+  "samples": [
+    {
+      "project": "JRACLOUD",
+      "started": "2026-12-22T16:44:46.375Z",
+      "ended": "2026-12-22T16:44:49.271Z",
+      "jql": "project = JRACLOUD AND issuetype = Bug AND resolution IS EMPTY ORDER BY updated DESC, key DESC",
+      "rows": [
+        {
+          "key": "JRACLOUD-99960",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-98912",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-98036",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100508",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100505",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100510",
+          "group": "target",
+          "baseline": false,
+          "explicit": false
+        },
+        {
+          "key": "JRACLOUD-100509",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100435",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-92908",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100459",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100409",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100387",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100507",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100502",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100495",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100471",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-97939",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-94940",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-79453",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-81846",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-81997",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-98178",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-68960",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-96195",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-95042",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-81938",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-84956",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-79002",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-96474",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-99245",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-95921",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-97432",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-93530",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-96652",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-79397",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-83945",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-96922",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-89798",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-97692",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-94303",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-97427",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-98471",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-83250",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-98331",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-98348",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-93305",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-95037",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-84885",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-93075",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JRACLOUD-100376",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "project": "CONFCLOUD",
+      "started": "2026-12-22T16:44:49.271Z",
+      "ended": "2026-12-22T16:44:51.525Z",
+      "jql": "project = CONFCLOUD AND issuetype = Bug AND resolution IS EMPTY ORDER BY updated DESC, key DESC",
+      "rows": [
+        {
+          "key": "CONFCLOUD-85637",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84052",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85636",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85635",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85628",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85626",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85634",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85620",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85633",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85632",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84254",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-79437",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85021",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-80382",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-80513",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-73971",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-79944",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-82235",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83805",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-81089",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84258",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84434",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-57908",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-75395",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-78968",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-76180",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83634",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85368",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-82047",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83056",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83351",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83434",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84440",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85225",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-75810",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83050",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85289",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85416",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-79100",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83754",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-78532",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-79478",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84464",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83606",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-73936",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-83653",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-85464",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-82229",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84124",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "CONFCLOUD-84872",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "project": "JSDCLOUD",
+      "started": "2026-12-22T16:44:51.525Z",
+      "ended": "2026-12-22T16:44:54.049Z",
+      "jql": "project = JSDCLOUD AND issuetype = Bug AND resolution IS EMPTY ORDER BY updated DESC, key DESC",
+      "rows": [
+        {
+          "key": "JSDCLOUD-20005",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20125",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20229",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20095",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20133",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17056",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17062",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19800",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-18917",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19941",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17901",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17546",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-1367",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17699",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20173",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20227",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20232",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19207",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19816",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17448",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-16473",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17539",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20144",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-14715",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19144",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19681",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19939",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-11995",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-4179",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-18938",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-18570",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20009",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20224",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-13344",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-15040",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-18423",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-16176",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-10532",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-17559",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-16720",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19491",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-18349",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-16828",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19486",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-18344",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20207",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19072",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19679",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-19071",
+          "group": "empty",
+          "baseline": false,
+          "explicit": true
+        },
+        {
+          "key": "JSDCLOUD-20084",
+          "group": "other",
+          "baseline": true,
+          "explicit": true
+        }
+      ]
+    }
+  ]
+}
