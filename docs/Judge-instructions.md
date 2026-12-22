@@ -1,5 +1,7 @@
 # Test Same Story? in Jira Cloud
 
+**[Install Same Story? on Jira Cloud][jira-install]** · [Setup steps](#install) · [Watch the demo](https://youtu.be/MiE_pyycwbE)
+
 **Testing alone?** Install once, then pick the path that matches your site. The private checkout and queue preview run inside Jira without model calls or edits to work items and filters.
 
 | What you have | Where to start | What to look for |
@@ -79,3 +81,5 @@ Skip this section for the Jira and Rovo demonstrations. It requires an authorize
 4. In Jira, lock your own answers and compare. After approval, **Get approved acceptance examples** retrieves the current fixture. Disable external access again if it was enabled solely for this test.
 
 To reproduce the video example, have the client exclude the unlabeled item while you include it. The other two controls should agree. After approval, retrieve the examples and check the empty case. On a disposable story only, edit its description and repeat the lookup. Expect `approved: false` until the new rule is reviewed. The video visualizes a synthetic handler test. A live external client needs the permissions and sign-in above.
+
+[jira-install]: https://developer.atlassian.com/console/install/921a7aea-2de7-4c39-bf02-758bff89130c?signature=AYABeOnMaaFLb3kcPt4xXO%2FxbOQAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucB2YKVmKwjG%2BFGpQxjcz6mVgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDAzeP9pzST5r7mm%2FRgIBEIA7l1WgmN%2FoOgtV%2BLOYt7aAVippcrcRPO23rYMQddyI3fOLi%2Fv4dQZAaVi0wSVHiytxOzhfcAUDwUMahXYAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgH1iZg5t7qtk7ILwF3nZCz2AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMa9RduWvOxY%2BKJEifAgEQgDviaZhYicx2TXfI6%2FY%2FObM9a6QqW4NGK6RzOcU704nXwiIIlWRSwIgcA%2F444iMbDBi4L5%2FXfM3wDfuSbAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAbZ8zGERrBG8fAELUwd1s0EAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0OsxFSI4IL2qEzjUCARCAOwsqHNO81HLAJU9kCCXoTiIWyLj56PybTj5%2FhP9v77nVg2jHtmpAcUsCHDYlCh%2FygKOVUiwdYtMOu4tiAgAAAAAMAAAQAAAAAAAAAAAAAAAAAGVcVXwZ7ysRcHDPtmk16i3%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIKx8RvFe09wuosafrmX%2FeApl3rC7LhhBuKeAuWXCRsr%2BMpi4jRD%2BvA%2B3%2F33WRIBr%2FbWuUwXsBTu6RuU%2B41D%2Fb07p0%3D&product=jira
