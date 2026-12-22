@@ -38,7 +38,9 @@ Forge runs the comparison with your Jira permissions. For supported free-text ru
 
 Through Atlassian MCP, a coding agent can answer the same cases blind, then retrieve the approved tests. Forge storage ties approval to the Jira revision. Edit the rule and Rovo and MCP stop using the old answer.
 
-[![Forge architecture from Jira decision to test, Rovo and MCP](assets/gallery/06-Architecture.png)](assets/gallery/06-Architecture.png)
+[![Forge architecture from Jira decision to test, Rovo and MCP](assets/architecture-flow.png)](docs/Architecture.md)
+
+[Explore the Mermaid diagram and source code](docs/Architecture.md)
 
 ## Challenges we ran into
 
